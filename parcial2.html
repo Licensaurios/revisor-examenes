@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light" />
+    <title>Revisor de exámenes · 2do parcial</title>
+  </head>
+  <body>
+    <main id="app" class="app">
+      <header class="app-header">
+        <h1>Revisor de exámenes · 2do parcial</h1>
+        <p class="lead">Vectores: dispositivos localizadores DL1 y DL2.</p>
+        <p><a href="/">← 1er parcial</a></p>
+      </header>
+
+      <section id="center" class="card">
+        <div class="field">
+          <label for="examen-trigger" id="lbl-examen">Examen</label>
+          <div class="select">
+            <select id="examen-id" name="examen_id" hidden>
+              <option value="" disabled selected>Selecciona un examen</option>
+            </select>
+            <button
+              type="button"
+              id="examen-trigger"
+              class="select-trigger"
+              aria-haspopup="listbox"
+              aria-expanded="false"
+              aria-controls="examen-menu"
+              aria-labelledby="lbl-examen"
+            >
+              <span class="select-value placeholder" data-placeholder="Selecciona un examen"
+                >Selecciona un examen</span
+              >
+              <svg class="select-caret" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+                <path
+                  fill="currentColor"
+                  d="M4.22 6.22a.75.75 0 0 1 1.06 0L8 8.94l2.72-2.72a.75.75 0 1 1 1.06 1.06l-3.25 3.25a.75.75 0 0 1-1.06 0L4.22 7.28a.75.75 0 0 1 0-1.06Z"
+                />
+              </svg>
+            </button>
+            <ul id="examen-menu" class="select-menu" role="listbox" aria-labelledby="lbl-examen" hidden></ul>
+          </div>
+        </div>
+      </section>
+
+      <output id="status" class="report" aria-live="polite"></output>
+    </main>
+    <script type="module" src="/src/parcial2.js"></script>
+  </body>
+</html>

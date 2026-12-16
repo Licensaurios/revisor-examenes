@@ -352,7 +352,8 @@ select:focus {
   border-bottom: 1px solid var(--border);
 }
 
-.report ul {
+.report ul,
+.report ol {
   margin: 0;
   padding-left: 1.2rem;
 }

@@ -11,6 +11,7 @@ import {
   calcularRespuestasCorrectas,
   formatear
 } from './utils/examenes.js'
+import { tabla } from './utils/markdown.js'
 
 const elementos = {
   form: document.getElementById('upload-form'),
@@ -63,16 +64,6 @@ function actualizarVista() {
 }
 
 /* ---------- Generación del reporte (Markdown) ---------- */
-
-const fila = (...celdas) => `| ${celdas.join(' | ')} |`
-
-function tabla(encabezados, filas) {
-  return [
-    fila(...encabezados),
-    fila(...encabezados.map(() => '---')),
-    ...filas.map((celdas) => fila(...celdas))
-  ].join('\n')
-}
 
 function seccionConcreto(parametroValor, correctas) {
   const {
