@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "titulo": "2do Examen Parcial - Física",
+    "docente": "Ing. Candida Yadhira Acuña Armenta",
+    "total_examenes": 2,
+    "nota_tipos": "Los nombres 'Tipo 1' y 'Tipo 2' no vienen en el original; indican la posición en la hoja (mitad superior y mitad inferior)",
+    "unidades": "El examen no indica unidades",
+    "requisitos_validez": [
+      "Va acompañado del procedimiento de resolución",
+      "El procedimiento es legible y resuelto en orden cronológico",
+      "El resultado se encierra, remarca, encuadra, etc.",
+      "Todas las hojas utilizadas deben llevar su nombre"
+    ]
+  },
+  "ejercicio": {
+    "tema": "Vectores en el espacio: distancia, producto cruz, producto punto y área",
+    "contexto": "Un par de dispositivos localizadores (DL1 y DL2) en un sistema xyz, utilizados para ubicar una base meteorológica",
+    "interpretacion": "DL1 y DL2 se toman como vectores de posición A y B medidos desde el origen",
+    "incisos": [
+      {
+        "inciso": "a",
+        "pregunta": "La distancia entre los dos dispositivos",
+        "formula": "d = |B - A| = √((x2 - x1)² + (y2 - y1)² + (z2 - z1)²)"
+      },
+      {
+        "inciso": "b",
+        "pregunta": "El vector perpendicular generado por ambos dispositivos",
+        "formula": "A × B = (AyBz - AzBy, AzBx - AxBz, AxBy - AyBx)",
+        "nota": "B × A = -(A × B) también es perpendicular a ambos; se acepta cualquiera de los dos"
+      },
+      {
+        "inciso": "c",
+        "pregunta": "El ángulo entre DL1 y DL2",
+        "formula": "θ = arccos(A·B / (|A||B|))"
+      },
+      {
+        "inciso": "d",
+        "pregunta": "El área del triángulo formado entre DL1 y DL2",
+        "formula": "Área = |A × B| / 2",
+        "nota": "Triángulo con vértices en el origen, DL1 y DL2"
+      }
+    ]
+  },
+  "examenes": [
+    {
+      "id": 1,
+      "tipo": "Tipo 1",
+      "posicion_en_hoja": "mitad superior",
+      "DL1": [3, 4, 0],
+      "DL2": [3, 4, 5],
+      "respuestas_esperadas": {
+        "distancia": 5,
+        "vector_perpendicular": [20, -15, 0],
+        "angulo_grados": 45,
+        "area": 12.5
+      }
+    },
+    {
+      "id": 2,
+      "tipo": "Tipo 2",
+      "posicion_en_hoja": "mitad inferior",
+      "DL1": [6, 8, 0],
+      "DL2": [6, 8, 10],
+      "respuestas_esperadas": {
+        "distancia": 10,
+        "vector_perpendicular": [80, -60, 0],
+        "angulo_grados": 45,
+        "area": 50
+      }
+    }
+  ]
+}
